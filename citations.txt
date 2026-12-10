@@ -1,0 +1,96 @@
+CITATIONS — The Philosopher's Stone (ITD 110)
+Author: Zachary Dube (zjd2783@email.vccs.edu)
+Updated: December 10, 2026
+
+====================================================================
+1. BASE TEMPLATE & ORIGINAL MEDIA
+====================================================================
+
+BASE TEMPLATE CITATION
+Source: ITD 110 CSS Design Template
+What for: Foundational layout and styling structure for the site.
+What I changed: Adapted classes, tokens, and components for The Philosopher's Stone.
+
+ORIGINAL AUDIO MEDITATIONS (NON-AI)
+Files: media/materialist-anchor.mp3, media/idealist-horizon.mp3, media/dialectical-synthesis.mp3
+Creator / Voice: Zachary Dube (2026-12)
+What for: Three guided audio sessions and transcripts on media.html.
+
+====================================================================
+2. AI USE — STRUCTURE, CODE, ACCESSIBILITY & DOCUMENTATION
+====================================================================
+
+AI USE - CSS SIMPLIFICATION, OVERLAY FIX & COPY PRUNING
+Tool: Gemini (Google)
+Date: 2026-11
+Prompt: "Identify extraneous elements from starter code and explain overlay fix." / "Change derivative laundromat context to grocery store"
+What I changed: Removed extraneous CSS rules, fixed hero overlay layering, restructured about.html around the academy overview and three faculty cards, and edited copy directly.
+
+AI USE - TYPOGRAPHY INTEGRATION
+Tool: Gemini (Google)
+Date: 2026-11
+Prompt: "Help me integrate Cinzel & Inter in HTML?"
+What I changed: Used the generated Google Fonts link tags and wrote the surrounding markup and CSS custom properties myself.
+
+AI USE - HERO LAYOUT STRUCTURE
+Tool: Gemini (Google)
+Date: 2026-11
+Prompt: "How do I structure eyebrow and hero text for an observatory philosophy theme?"
+What I changed: Adapted the HTML hierarchy, wrote the copy ("The Observatory : Threshold of Inquiry"), and applied custom spacing tokens.
+
+AI USE - MOBILE MENU TOGGLE
+Tool: Gemini (Google)
+Date: 2026-11
+Prompt: "How do I build the trifaceted chart hamburger with simple js"
+What I changed: Adapted the nth-child bar positioning and active states to fit the site header.
+
+AI USE - CSS COMMENT AUDIT
+Tool: Gemini (Google)
+Date: 2026-11
+Prompt: "Evaluate comments for clarity and completeness, explaining mistakes/gaps."
+What I changed: Wrote the initial CSS comment structure and audited all rewrites.
+
+AI USE - LIGHTBOX MODALS (GALLERY & MEDIA)
+Tool: Gemini (Google)
+Date: 2026-12
+Prompt: "How do I implement the lightboxes?" / "How do I add a :target lightbox modal with an Enlarge artwork link for media artwork?"
+What I changed: Implemented pure-CSS :target lightbox modals and Close links across gallery.html and media.html.
+
+AI USE - MARKUP CLEANUP & FORMATTING
+Tool: Gemini (Google)
+Date: 2026-12
+Prompt: "Clean up this HTML draft: fix any unclosed or mismatched tags, keep semantic structure intact, standardize spacing and punctuation in headings and captions, and keep copy concise."
+What I changed: Fixed unclosed/mismatched tags and streamlined copy on gallery.html, media.html, and contact.html.
+
+AI USE - CITATIONS & FEEDBACK LOG FORMATTING
+Tool: Gemini (Google)
+Date: 2026-12
+Prompt: "Standardize formatting of citations/feedback log, identify format problems in code." / "Organize these draft revision notes into a clear feedback log grouped by milestone with concise, non-repetitive bullet points and consistent dates."
+What I changed: Consolidated revision notes into feedback-log.txt and standardized all entries in citations.txt.
+
+====================================================================
+3. AI IMAGE GENERATION CITATIONS
+====================================================================
+
+SITE BRANDING & HERO
+Tool: Gemini (Google) | Date: 2026-11 | File: images/logo.jpg | Prompt: "Minimalist gold astrolabe and stone archway emblem on a dark obsidian background" | Use: Site header and footer logo across all pages.
+Tool: Gemini (Google) | Date: 2026-11 | File: images/hero.jpg | Prompt: "Dark atmospheric garden observatory at night with stone archways and subtle golden light" | Use: Home page hero background on index.html.
+Tool: ChatGPT (OpenAI) | Date: 2026-11 | File: images/academy.jpg | Prompt: "Generate Image: Regal academy hall with arched stone columns and warm candlelight" | Use: Academy overview section on about.html.
+
+MATERIALISM STUDIES (HOME, ABOUT, GALLERY & MEDIA)
+Tool: Gemini (Google) | Date: 2026-11 | File: images/card-materialism.jpg | Prompt: "Minimalist gold anvil and mineral root emblem on dark slate background" | Use: Materialism lens card (index.html), Gallery Study 01a (gallery.html), and Materialist Anchor cover art (media.html).
+Tool: Gemini (Google) | Date: 2026-12 | File: images/mat-boots.jpg | Prompt: "Minimalist flat lay photography on a rough slate background: a pair of worn leather hiking boots next to a crumpled physical paper map, warm golden light coming from the left, photorealistic, high detail." | Use: Gallery Study 01b - Physical constraints (gallery.html).
+Tool: Gemini (Google) | Date: 2026-12 | File: images/mat-coffee.jpg | Prompt: "Photorealistic close-up of hands gripping a cold, textured ceramic mug of coffee, steam rising, soft diffused light, depth of field focused on the hands and mug." | Use: Gallery Study 01c - Sensory grounding (gallery.html).
+Tool: ChatGPT (OpenAI) | Date: 2026-11 | File: images/prof-materialism.jpg | Prompt: "Generate: Portrait of the Professor of Materialism beside a dark stone anvil and mineral samples" | Use: Professor of Materialism card (about.html) and Gallery Study 01d (gallery.html).
+
+IDEALISM STUDIES (HOME, ABOUT, GALLERY & MEDIA)
+Tool: Gemini (Google) | Date: 2026-11 | File: images/card-idealism.jpg | Prompt: "Minimalist gold geometrical arch and blueprint emblem on dark slate background" | Use: Idealism lens card (index.html), Gallery Study 02a (gallery.html), and Idealist Horizon cover art (media.html).
+Tool: Gemini (Google) | Date: 2026-12 | File: images/ide-sketch.jpg | Prompt: "Architectural sketch on textured drafting paper: abstract geometry turning into interconnected thought bubbles, fine black ink with light sepia wash, cinematic lighting." | Use: Gallery Study 02b - Conceptual mapping (gallery.html).
+Tool: Gemini (Google) | Date: 2026-12 | File: images/ide-window.jpg | Prompt: "Minimalist photography of a person looking out a clean window at a foggy landscape, interior is dark and warm, exterior is cool and diffuse." | Use: Gallery Study 02c - Frame of perception (gallery.html).
+Tool: ChatGPT (OpenAI) | Date: 2026-11 | File: images/prof-idealism.jpg | Prompt: "Generate: Portrait of the Professor of Idealism beside architectural blueprints and arched geometry" | Use: Professor of Idealism card (about.html) and Gallery Study 02d (gallery.html).
+
+DIALECTICS STUDIES (HOME, ABOUT, GALLERY & MEDIA)
+Tool: Gemini (Google) | Date: 2026-11 | File: images/card-dialectics.jpg | Prompt: "Minimalist gold interlocking rings and rising flame emblem on dark slate background" | Use: Dialectics lens card (index.html), Gallery Study 03a (gallery.html), and Dialectical Synthesis cover art (media.html).
+Tool: Gemini (Google) | Date: 2026-12 | File: images/dia-force.jpg | Prompt: "Studio photography of two opposing forces meeting: a rough, unpolished stone cube pushing against a smooth, polished metal sphere on a dark reflective surface, dramatic side lighting." | Use: Gallery Study 03b - Opposing forces (gallery.html).
+Tool: Gemini (Google) | Date: 2026-12 | File: images/dia-bridge.jpg | Prompt: "Architectural visualization of a bridge connecting two disconnected cliffs at sunset, the bridge is made of glass and steel, glowing warmly in the golden hour light." | Use: Gallery Study 03c - Synthesis across tension (gallery.html).
+Tool: ChatGPT (OpenAI) | Date: 2026-11 | File: images/prof-dialectics.jpg | Prompt: "Generate: Portrait of the Professor of Dialectics beside interlocking rings and a rising flame" | Use: Professor of Dialectics card (about.html) and Gallery Study 03d (gallery.html).

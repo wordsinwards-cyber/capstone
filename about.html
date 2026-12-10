@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About : The Philosopher's Stone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== SITE HEADER ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="logo">
+        <!-- AI image: Gemini (Google) (2026-11). Prompt: "Minimalist gold astrolabe and stone archway emblem on a dark obsidian background" -->
+        <img class="logo__icon" src="images/logo.jpg" alt="" width="40" height="40">
+        <span class="logo__text">The Philosopher's Stone</span>
+      </a>
+
+      <button class="menu-toggle" type="button"
+              aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="cluster">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Academy Overview -->
+    <section class="section section--dark">
+      <div class="container stack">
+        <div class="container--narrow stack center reveal">
+          <p class="eyebrow">About : Regal Academy</p>
+          <h1>Welcome to Class</h1>
+          <p class="lead">Learning Awaits</p>
+          <p>Inside The Philosopher's Stone observatory, Regal Academy is the study hall where each lens is taught as a practical way to read everyday life.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__media">
+            <!-- AI image: ChatGPT (OpenAI) (2026-11). Prompt: "Generate Image: Regal academy hall with arched stone columns and warm candlelight" -->
+            <img class="card__img" src="images/academy.jpg" alt="Regal academy hall with arched stone columns and warm candlelight">
+          </div>
+          <div class="card__body stack">
+            <p class="eyebrow">Methodology</p>
+            <h2>Simple frameworks mapped to your experience</h2>
+            <p>Each professor shows how a distinct philosophical lens shifts your ordinary choices, highlighting where your attention lands with friends, when reading, and on weekend plans.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Professors & Everyday Scenarios -->
+    <section class="section" id="faculty">
+      <div class="container stack">
+        <div class="container--narrow stack center reveal">
+          <p class="eyebrow">The Faculty</p>
+          <h2>Meet your Teachers</h2>
+        </div>
+
+        <div class="grid reveal">
+
+          <article class="card">
+            <div class="card__media">
+              <!-- AI image: ChatGPT (OpenAI) (2026-11). Prompt: "Generate: Portrait of the Professor of Materialism beside a dark stone anvil and mineral samples" -->
+              <img class="card__img" src="images/prof-materialism.jpg" alt="Portrait of the Professor of Materialism beside a dark stone anvil and mineral samples">
+            </div>
+            <div class="card__body stack">
+              <p class="card__number">01</p>
+              <h3>Materialism</h3>
+              <p><strong>Focus:</strong> Physical conditions and solid ground.</p>
+              <p><strong>Friend:</strong> Tone, energy, setting.</p>
+              <p><strong>Book:</strong> Concrete claims, structure, physical context.</p>
+              <p><strong>Weekend:</strong> Time, cost, distance, stamina.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <!-- AI image: ChatGPT (OpenAI) (2026-11). Prompt: "Generate: Portrait of the Professor of Idealism beside architectural blueprints and arched geometry" -->
+              <img class="card__img" src="images/prof-idealism.jpg" alt="Portrait of the Professor of Idealism beside architectural blueprints and arched geometry">
+            </div>
+            <div class="card__body stack">
+              <p class="card__number">02</p>
+              <h3>Idealism</h3>
+              <p><strong>Focus:</strong> Form, concept, and inner meaning.</p>
+              <p><strong>Friend:</strong> Values, assumptions, intent.</p>
+              <p><strong>Book:</strong> Core concepts, worldview, shifts in view.</p>
+              <p><strong>Weekend:</strong> Mood, theme, desired experience.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <!-- AI image: ChatGPT (OpenAI) (2026-11). Prompt: "Generate: Portrait of the Professor of Dialectics beside interlocking rings and a rising flame" -->
+              <img class="card__img" src="images/prof-dialectics.jpg" alt="Portrait of the Professor of Dialectics beside interlocking rings and a rising flame">
+            </div>
+            <div class="card__body stack">
+              <p class="card__number">03</p>
+              <h3>Dialectics</h3>
+              <p><strong>Focus:</strong> Active tension and opposing forces.</p>
+              <p><strong>Friend:</strong> Friction, contrast, how pushback sharpens thought.</p>
+              <p><strong>Book:</strong> Tensions, counter-examples, turning points.</p>
+              <p><strong>Weekend:</strong> Rest vs. novelty, solo vs. social.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Observation Note placed inside main above footer to prevent footer overlap -->
+    <div class="section">
+      <div class="container">
+        <div class="panel--parchment stack">
+          <p class="eyebrow">Observation Note</p>
+          <p>Every lens in the observatory has value.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ===== SITE FOOTER ===== -->
+  <footer class="site-footer">
+
+    <div class="container footer__grid">
+
+      <!-- Column 1: garden observatory brand and summary -->
+      <div class="footer__brand stack">
+        <a href="#top" class="logo footer__logo">
+          <!-- AI image: Gemini (Google) (2026-11). Prompt: "Minimalist gold astrolabe and stone archway emblem on a dark obsidian background" -->
+          <img class="logo__icon" src="images/logo.jpg" alt="" width="40" height="40">
+          <span>The Philosopher's Stone</span>
+        </a>
+        <p>The Garden.<br>Everyday philosophy made accessible.</p>
+        <p><a href="mailto:zjd2783@email.vccs.edu">Ask a question</a></p>
+      </div>
+
+      <!-- Column 2: Secondary page navigation -->
+      <nav class="footer__links" aria-label="Footer navigation">
+        <p class="footer__heading">Explore</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 3: Axiom -->
+      <div class="card">
+        <div class="card__body stack">
+          <p class="footer__heading">TRUTH</p>
+          <p>"The bedrock of existence; if nothing else, know that something exists."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative background wordmark hidden from screen readers -->
+    <p class="footer__wordmark" aria-hidden="true">Recognize.</p>
+
+    <!-- Bottom bar: attribution and back-to-top anchor -->
+    <div class="container footer__bottom">
+      <p><time datetime="2026-11-16">December 10, 2026</time> &middot; Designed by Zachary Dube &middot; ITD 110</p>
+      <a href="#top" class="to-top" aria-label="Back to top">
+        <span aria-hidden="true">&uarr;</span>
+      </a>
+    </div>
+
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

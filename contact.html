@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact : The Philosopher's Stone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== SITE HEADER ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- AI image: Gemini (Google) (2026-11). Prompt: "Minimalist gold astrolabe and stone archway emblem on a dark obsidian background" -->
+      <a href="index.html" class="logo">
+        <img class="logo__icon" src="images/logo.jpg" alt="" width="40" height="40">
+        <span class="logo__text">The Philosopher's Stone</span>
+      </a>
+
+      <button class="menu-toggle" type="button"
+              aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="cluster">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Contact Header -->
+    <section class="section section--dark section--compact-bottom" id="contact-intro">
+      <div class="container stack">
+        <div class="container--narrow stack center reveal">
+          <p class="eyebrow">Contact : The Garden</p>
+          <h1>Offerings &amp; Contact</h1>
+          <p class="lead">Explore lens study offerings and send a question or note.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--compact-top" id="offerings" aria-labelledby="offerings-heading">
+      <div class="container stack">
+        <div class="container--narrow stack reveal">
+          <p class="eyebrow">Refine your Offering</p>
+          <h2 id="offerings-heading">Verify. Send.</h2>
+
+          <div class="stack">
+            <details class="card">
+              <summary class="card__body">Materialist Lens Check &mdash; Physical &amp; Practical Framing</summary>
+              <div class="card__body stack">
+                <p>Examine concrete constraints, energy, habits, and environment around a real decision or everyday plan.</p>
+              </div>
+            </details>
+
+            <details class="card">
+              <summary class="card__body">Idealist Lens Check &mdash; Concepts &amp; Perspective</summary>
+              <div class="card__body stack">
+                <p>Clarify underlying assumptions, mental models, and how framing shapes what stands out in a situation.</p>
+              </div>
+            </details>
+
+            <details class="card">
+              <summary class="card__body">Dialectical Lens Check &mdash; Tension &amp; Synthesis</summary>
+              <div class="card__body stack">
+                <p>Work through competing claims or opposing pulls to see how a broader synthesis takes shape.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessible Contact Form -->
+    <section class="section section--dark" id="contact-form-section" aria-labelledby="contact-form-heading">
+      <div class="container stack">
+        <div class="container--narrow stack reveal">
+          <p class="eyebrow">Direct Note</p>
+          <h2 id="contact-form-heading">Send a Message</h2>
+          <p>All fields are required.</p>
+
+          <!-- AI use: Gemini (Google) (2026-12). Prompt: "What elements are formatted or organized incorrectly/inefficiently? Suggest corrections" -->
+          <form class="stack" action="mailto:zjd2783@email.vccs.edu" method="post" enctype="text/plain">
+            <div class="stack">
+              <label for="contact-name">Name (required)</label>
+              <input id="contact-name" name="name" type="text" required autocomplete="name">
+            </div>
+
+            <div class="stack">
+              <label for="contact-email">Email (required)</label>
+              <input id="contact-email" name="email" type="email" required autocomplete="email">
+            </div>
+
+            <div class="stack">
+              <label for="contact-message">Message (required)</label>
+              <textarea id="contact-message" name="message" rows="6" required></textarea>
+            </div>
+
+            <button class="btn" type="submit">Open Email Draft</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Observation Note placed inside main above footer to prevent footer overlap -->
+    <div class="section section--compact-top">
+      <div class="container">
+        <div class="panel--parchment stack">
+          <p class="eyebrow">Observation Note</p>
+          <p>Every lens in the observatory has value.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ===== SITE FOOTER ===== -->
+  <footer class="site-footer">
+
+    <div class="container footer__grid">
+
+      <!-- Column 1: garden observatory brand and summary -->
+      <div class="footer__brand stack">
+        <a href="#top" class="logo footer__logo">
+          <!-- AI image: Gemini (Google) (2026-11). Prompt: "Minimalist gold astrolabe and stone archway emblem on a dark obsidian background" -->
+          <img class="logo__icon" src="images/logo.jpg" alt="" width="40" height="40">
+          <span>The Philosopher's Stone</span>
+        </a>
+        <p>The Garden.<br>Everyday philosophy made accessible.</p>
+        <p><a href="mailto:zjd2783@email.vccs.edu">Ask a question</a></p>
+      </div>
+
+      <!-- Column 2: Secondary page navigation -->
+      <nav class="footer__links" aria-label="Footer navigation">
+        <p class="footer__heading">Explore</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 3: Axiom -->
+      <div class="card">
+        <div class="card__body stack">
+          <p class="footer__heading">TRUTH</p>
+          <p>"The bedrock of existence; if nothing else, know that something exists."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative background wordmark hidden from screen readers -->
+    <p class="footer__wordmark" aria-hidden="true">Recognize.</p>
+
+    <!-- Bottom bar: attribution and back-to-top anchor -->
+    <div class="container footer__bottom">
+      <p><time datetime="2026-12-10">December 10, 2026</time> &middot; Designed by Zachary Dube &middot; ITD 110</p>
+      <a href="#top" class="to-top" aria-label="Back to top">
+        <span aria-hidden="true">&uarr;</span>
+      </a>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

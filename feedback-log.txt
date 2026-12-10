@@ -1,0 +1,27 @@
+FEEDBACK LOG — The Philosopher's Stone (ITD 110)
+Author: Zachary Dube (zjd2783@email.vccs.edu)
+Updated: December 10, 2026
+
+Initial Design System & Layout (11/2026):
+- Replaced starter index.html copy/h1 and style.css tokens/palette with The Philosopher's Stone setup; standardized filename to style.css.
+- Set target audience and context: college students new to philosophy reading on a phone.
+- Added text to #E6DFD5 parchment panels; moved Observation Note inside main above footer to prevent overlap.
+- Defined responsive mobile sizing for h1-h3.
+- Mapped CSS Grid (three-column cards and footer) and Flexbox (header and navigation cluster).
+- Defined checkable style rules, including gold (#D4AF37) restricted to focus states rather than acting as the sole error indicator.
+
+Content, Navigation & AI Attribution:
+- Added site story, bullet list, external/mailto links (zjd2783@email.vccs.edu), and subpage content across about.html and gallery.html.
+- Added plain-language comments above AI-assisted code/assets, drafted and pruned CSS comments with Gemini, and updated citations.txt.
+
+Gallery, Media & Contact Refinements (12/2026):
+- Expanded gallery.html to 12 unique images (4 per lens across Materialism, Idealism, and Dialectics) using 3 emblems, 3 professor portraits, and 6 lens study images wrapped in <figure>/<figcaption> with :target lightboxes and Close links.
+- Added one <ul> and one <ol> to gallery.html and trimmed excess card copy for minimalist scannability.
+- Focused media.html on the three guided audio meditations (materialist-anchor.mp3, idealist-horizon.mp3, dialectical-synthesis.mp3) voiced by Zachary Dube, omitting the original video requirement.
+- Added required list, <details> transcript blocks, December 2026 footer dates, and compact section spacing modifiers to media.html and style.css.
+- Built contact.html with an accessible <details>/<summary> offerings accordion and a required, labeled contact form (name, email, message).
+- Renamed FEEDBACK.txt to feedback-log.txt and consolidated revision notes into a single log.
+
+Deployment, Validation & Packaging:
+- Deployed the live site and ran HTML/CSS validation on all pages and css/style.css.
+- Saved validator and desktop/mobile page screenshots into screenshots/ and packaged the project into capstone_dube.zip.
